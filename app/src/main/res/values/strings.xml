@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_desc">Automatically scrolls reels and short videos after a set interval.</string>
+</resources>
